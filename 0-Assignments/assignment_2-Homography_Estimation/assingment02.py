@@ -216,7 +216,7 @@ if len(good) > MIN_MATCH_COUNT:
     img4 = cv.warpPerspective(img1, M, (img2.shape[1], img2.shape[0])) 
 
 else:
-    print("Not enough matches are found - {}/{}".format(len(good), MIN_MATCH_COUNT))
+    print(f"Not enough matches are found - {len(good)}/{MIN_MATCH_COUNT}")
     matchesMask = None
 
 draw_params = dict(matchColor       = (0,255,0), # draw matches in green color
